@@ -87,7 +87,7 @@
 </div>
 </article><article id="block-mv4aashn-xtktlazij" class="box">
 <header class="box-head no-icon">
-<h1 class="box-title">Rendimiento de una máquina o transformación energética</h1>
+<h1 class="box-title">Rendimiento de una máquina o transformación energética</h1>
 <button class="box-toggle box-toggle-on" title="Toggle content">
 <span>Toggle content</span>
 </button></header>
@@ -98,6 +98,7 @@
 <div class="marco-formula"><p class="formula-bloque">\[\begin{aligned} \eta &= \frac{E_{\text{útil}}}{E_{\text{absorbida}}} \\ &= \frac{W_{\text{útil}}}{W_{\text{absorbido}}} \\ &= \frac{P_{\text{útil}}}{P_{\text{absorbida}}} \end{aligned}\]</p></div>
 <p>El rendimiento así obtenido es un valor que <strong>siempre será menor que 1</strong>, porque no puedo crear energía de la nada. No puedo obtener mayor energía (E<sub>útil</sub>) que la que entra en el sistema (E<sub>absorbida</sub>).</p>
 <p>Habitualmente el rendimiento <strong>se expresa en porcentaje</strong>, para lo que hay que <strong>multiplicar por 100</strong> el valor obtenido con la fórmula anterior.</p>
+<p>Por ejemplo, un motor que absorbe 1000 W de la red y da 850 W en su eje tiene un rendimiento \(\eta = 850 / 1000\) = 0,85, es decir, del 85 %. Los 150 W restantes se pierden, sobre todo como calor.</p>
 </div>
 </div>
 </article><article id="block-mv4aashn-s2cadena" class="box">
@@ -123,10 +124,11 @@
 <li>Potencia eléctrica: \(P_{\text{útil}} = \eta_{\text{total}}\cdot P_{\text{absorbida}} = \text{0,393}\cdot 400 = \text{157,2}\ \text{MW}\).</li>
 <li>Potencia perdida: \(400 - \text{157,2} = \text{242,8}\ \text{MW}\), la mayor parte en forma de calor que se lleva el agua de refrigeración.</li>
 </ol>
+<p>La figura es un <strong>diagrama de Sankey</strong> de este ejemplo: la potencia se dibuja como una banda cuyo grosor es proporcional a los megavatios, y en cada etapa se separa de ella una rama con lo que se pierde. Así se ve de un vistazo dónde se pierde más.</p>
 <img alt="Diagrama de Sankey de la central térmica del ejemplo: entran 400 MW de combustible; la caldera (η = 90 %) pierde 40 MW, la turbina (η = 45 %) pierde 198 MW, el alternador (η = 98 %) 3,2 MW y el transformador (η = 99 %) 1,6 MW, y a la red llegan 157,2 MW." src="../content/resources/sankey_central_termica.png" width="700" height="301" style="display: block; margin-left: auto; margin-right: auto;" /><a class="ampliar-fig" href="../content/resources/sankey_central_termica.png" target="_blank" rel="noopener" style="display:block;width:max-content;margin:.25rem auto .75rem;font-size:.85em">Ampliar</a>
 <p>La etapa que más pierde es la turbina. Por eso las centrales modernas buscan sobre todo mejorar esa parte, como verás en las centrales de ciclo combinado.</p>
 </div>
-<p>Volverás a usar esta idea en las <a href="../html/centrales-renovables.html">centrales hidroeléctricas</a>, donde \(P_e = \eta_t\cdot \eta_g\cdot \eta_m\cdot P_t\).</p>
+<p>Volverás a usar esta idea en las <a href="../html/centrales-renovables.html">centrales hidroeléctricas</a>, donde se multiplican el rendimiento de la turbina, el del generador y el mecánico.</p>
 </div>
 </div>
 </article><article id="block-1791918441276-7pg3na16o" class="box">

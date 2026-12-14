@@ -154,7 +154,7 @@
 <li>\(\rho\): densidad del agua (1000 kg/m<sup>3</sup>)</li>
 <li>\(g\): aceleración de la gravedad, \(g = \text{9,81}\ \text{m/s}^{2}\)</li>
 <li>\(Q\): caudal turbinable (m<sup>3</sup>/s)</li>
-<li>\(H\): desnivel disponible (m)</li>
+<li>\(H\): desnivel disponible o <strong>salto neto</strong> (m): la altura que baja el agua hasta la turbina</li>
 </ul>
 <p><br>La <strong>potencia media real</strong> o <strong>potencia</strong>&nbsp;<strong>efectiva</strong> tendrá que tener en cuenta las posibles <strong>pérdidas</strong> producidas en los elementos de la central. Para ello, se tendrán en cuenta los rendimientos:</p>
 <div class="marco-formula"><p class="formula-bloque">\[\begin{aligned} P_e &= \eta\cdot P_t \\ &= \eta_t\cdot \eta_g\cdot \eta_m\cdot P_t \end{aligned}\]</p></div>
@@ -163,7 +163,15 @@
 <li><strong>η<sub>t</sub>: rendimiento de la turbina</strong> (entre 0,85 y 0,95 en las turbinas actuales; menos si trabajan con un caudal muy distinto del de diseño)</li>
 <li><strong>η<sub>g</sub>: rendimiento del generador</strong> (entre 0,95 y 0,99; los grandes superan el 98 %)</li>
 <li><strong>η<sub>m</sub>: rendimiento mecánico</strong> del conjunto (valores entre&nbsp;0,95 y 0,99 con un adecuado mantenimiento y lubricación)</li>
-</ul></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2>Tipos de centrales hidroeléctricas</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><div class="exe-fx exe-tabs">
+</ul>
+<div class="bloque bloque-resuelto"><p class="bloque-titulo">Ejemplo resuelto</p>
+<p>Por las turbinas de una pequeña central pasan 10 m<sup>3</sup>/s de agua con un salto neto de 30 m. La turbina rinde un 90 % y el generador, un 97 %; las pérdidas mecánicas se desprecian. ¿Qué potencia eléctrica entrega?</p>
+<ol>
+<li>Potencia teórica: \(P_t = 1000\cdot \text{9,81}\cdot 10\cdot 30\) = 2 943 000 W, es decir, 2,943 MW.</li>
+<li>Rendimiento global: \(\eta = \text{0,90}\cdot \text{0,97}\) = 0,873.</li>
+<li>Potencia eléctrica: \(P_e = \text{0,873}\cdot \text{2,943}\) = 2,57 MW.</li>
+</ol>
+</div></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2>Tipos de centrales hidroeléctricas</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><div class="exe-fx exe-tabs">
 <h2>De embalse</h2>
 <p>Es el tipo más frecuente de central hidroeléctrica. Utilizan un embalse para almacenar agua e ir graduando el caudal que pasa por la turbina. Es posible generar energía durante todo el año si se dispone de reservas suficientes. Requieren una inversión mayor y su impacto ambiental también es mucho mayor.</p>
 <p>Existen dos variantes de este tipo de centrales:</p>
@@ -176,7 +184,7 @@
 <p>Se usan en zonas donde el terreno no presenta mucho desnivel. Es necesario que el caudal del río sea lo suficientemente constante como para asegurar una potencia determinada durante todo el año. En la temporada de precipitaciones abundantes, alcanzan su máxima&nbsp;potencia&nbsp;e incluso dejan pasar agua excedente. En cambio, durante la época seca, la&nbsp;potencia&nbsp;disminuye en función del caudal, llegando a ser casi nula en algunos ríos en verano.&nbsp;</p>
 <h2>De bombeo o reversibles</h2>
 <p>Son centrales que, además de poder transformar la energía potencial del agua en electricidad, tienen la capacidad de hacerlo a la inversa. Es decir, pueden aumentar la energía potencial del agua elevándola a un embalse o depósito, consumiendo para ello energía eléctrica. De esta manera <strong>pueden utilizarse como un método de almacenamiento de energía</strong> (una especie de batería gigante).</p>
-<p>Están concebidas para satisfacer la demanda energética en horas pico y almacenar energía en horas valle.</p>
+<p>Están concebidas para satisfacer la demanda energética en horas pico (las de más consumo) y almacenar energía en horas valle (las de menos consumo, como la noche).</p>
 <p>Aunque lo habitual es que estas centrales turbinen/bombeen el agua entre dos embalses a distinta altura, existe un caso particular llamado <strong>centrales de bombeo puro,</strong> en las que el embalse superior se sustituye por un <strong>gran depósito</strong> cuya única aportación de agua es la que se bombea del embalse inferior.</p>
 </div>
 </div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2>Otras formas de aprovechar energía hidráulica</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Además de las centrales de turbina que hemos visto, existen otras formas de aprovechar la energía del agua para generar electricidad:</p>
@@ -228,7 +236,7 @@
 <div id="idevice-mv4aasho-0wk5akm2h" class="idevice_node udl-content" data-idevice-path="../idevices/udl-content/" data-idevice-type="udl-content">
 <div class="exe-udlContent exe-udlContent-expression"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>La energía solar es un tipo de energía renovable que convierte la energía del sol en otra forma de energía (usualmente térmica o eléctrica).</p>
 <p>La radiación solar que alcanza la Tierra puede aprovecharse por medio de <strong>captadores</strong> que, mediante diferentes tecnologías, pueden transformarla en energía <strong>térmica</strong> o <strong>eléctrica</strong>.</p>
-<p>Los diferentes captadores o dispositivos se muestran en la siguiente tabla:</p>
+<p>Hay tres formas de aprovecharla, que verás una a una en este apartado. La tabla siguiente las resume: en qué se convierte la energía del sol, para qué se usa y con qué captadores. Te servirá de mapa del apartado:</p>
 <table class="tabla-datos">
 <thead><tr><th>Conversión de energía</th><th>Aplicaciones</th><th>Captadores</th></tr></thead>
 <tbody>
@@ -248,7 +256,15 @@
 </ul>
 <p>De toda esa potencia solar teórica disponible hay que tener en cuenta que solo podemos aprovechar una pequeña cantidad para obtener <strong>potencia eléctrica real.</strong></p>
 <div class="marco-formula"><p class="formula-bloque">\[P_e = \eta\cdot P_t = \eta\cdot K\cdot S\]</p></div>
-<p>El valor de&nbsp;η depende del tipo de central. En las solares <strong>térmicas</strong>, el ciclo de vapor convierte en electricidad entre el 35 y el 43 % del calor que recibe, pero antes se pierde parte de la radiación en los espejos y en el receptor: en las horas de más sol, η está entre el 15 y el 23 % (y en torno al 15 % de media a lo largo del año). En las <strong>fotovoltaicas</strong>, los paneles que se venden hoy tienen un rendimiento de entre el 21 y el 24 %, y el inversor también pierde algo (su rendimiento es de un 98 %): \(P_e = \eta_{\text{paneles}}\cdot\eta_{\text{inversor}}\cdot K\cdot S\).</p></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2>Centrales solares térmicas</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Este tipo de energía se presenta en forma de grandes centrales de, como mínimo, unos 10 MW de potencia. Las temperaturas que se alcanzan son muy altas, de unos 300 °C a más de 550 °C. Por eso el calor se recoge con un fluido preparado para esas temperaturas: un <strong>aceite térmico</strong> en los colectores cilindro-parabólicos (hasta unos 390 °C) y <strong>sales fundidas</strong> en las torres modernas (hasta unos 565 °C). Los captadores Fresnel, en cambio, calientan directamente agua y producen vapor, lo que simplifica la central.</p>
+<p>El valor de&nbsp;η depende del tipo de central. En las solares <strong>térmicas</strong>, el ciclo de vapor convierte en electricidad entre el 35 y el 43 % del calor que recibe, pero antes se pierde parte de la radiación en los espejos y en el receptor: en las horas de más sol, η está entre el 15 y el 23 % (y en torno al 15 % de media a lo largo del año). En las <strong>fotovoltaicas</strong>, los paneles que se venden hoy tienen un rendimiento de entre el 21 y el 24 %, y el inversor también pierde algo (su rendimiento es de un 98 %): \(P_e = \eta_{\text{paneles}}\cdot\eta_{\text{inversor}}\cdot K\cdot S\).</p>
+<div class="bloque bloque-resuelto"><p class="bloque-titulo">Ejemplo resuelto</p>
+<p>En una azotea se montan 12 m<sup>2</sup> de paneles fotovoltaicos de rendimiento 0,22, con un inversor de rendimiento 0,98. ¿Qué potencia eléctrica dan con una radiación de 1000 W/m<sup>2</sup>? ¿Qué energía producen si esa radiación se mantiene 4 horas?</p>
+<ol>
+<li>Potencia teórica: \(P_t = K\cdot S = 1000\cdot 12\) = 12 000 W.</li>
+<li>Potencia eléctrica: \(P_e = \text{0,22}\cdot \text{0,98}\cdot \text{12 000}\) = 2587 W, unos 2,59 kW.</li>
+<li>Energía: \(E = P_e\cdot t = \text{2,587}\cdot 4\) = 10,35 kWh.</li>
+</ol>
+</div></div></div></section><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2>Centrales solares térmicas</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>Este tipo de energía se presenta en forma de grandes centrales de, como mínimo, unos 10 MW de potencia. Las temperaturas que se alcanzan son muy altas, de unos 300 °C a más de 550 °C. Por eso el calor se recoge con un fluido preparado para esas temperaturas: un <strong>aceite térmico</strong> en los colectores cilindro-parabólicos (hasta unos 390 °C) y <strong>sales fundidas</strong> en las torres modernas (hasta unos 565 °C). Los captadores Fresnel, en cambio, calientan directamente agua y producen vapor, lo que simplifica la central.</p>
 <p>En este tipo de centrales suelen utilizarse tres tipos diferentes de captadores:</p>
 <div class="exe-fx exe-tabs">
 <h2>Campo de heliostatos</h2>
@@ -288,7 +304,7 @@
 <li>Para potencias superiores a los 100 kW se utiliza un transformador para elevar el voltaje a media tensión (15 o 25 kV) y se inyecta en la red de distribución. Las plantas más grandes elevan aún más la tensión y se conectan a la red de transporte.</li>
 </ul>
 <p><img alt="Esquema de una instalación fotovoltaica: los módulos producen corriente continua y el inversor la convierte en alterna; por encima de 100 kW, un transformador eleva la tensión antes de verterla a la red de distribución, que la lleva al consumo. Por debajo de 100 kW se vierte directamente a la red de baja tensión." src="../content/resources/instalacion_fotovoltaica.png" width="1000" height="323" style="display: block; margin-left: auto; margin-right: auto;" /><a class="ampliar-fig" href="../content/resources/instalacion_fotovoltaica.png" target="_blank" rel="noopener" style="display:block;width:max-content;margin:.25rem auto .75rem;font-size:.85em">Ampliar</a></p>
-<p>La potencia de un panel se da en <strong>vatios pico</strong> (Wp): la que da con K = 1000 W/m² y 25 °C. Las <strong>horas de sol útiles</strong> de los ejercicios son <em>horas de sol pico</em>: las horas que, a 1000 W/m², darían la misma energía que el día entero.</p>
+<p>La potencia de un panel se da en <strong>vatios pico</strong> (Wp): la que da con K = 1000 W/m² y 25 °C. Las <strong>horas de sol útiles</strong> de los ejercicios son <em>horas de sol pico</em> (también se llaman horas equivalentes de sol): las horas que, a 1000 W/m², darían la misma energía que el día entero.</p>
 <p>Las grandes plantas montan los paneles sobre <strong>seguidores de un eje</strong>, que giran de este a oeste siguiendo al sol: producen entre un 15 y un 25 % más al año que los paneles fijos (en el sur de Europa, un 20-26 %).</p>
 <p>Con el calor, los paneles rinden menos: pierden entre un 0,3 y un 0,5 % por cada grado por encima de 25 °C, y en verano sus células pasan de 60 °C.</p>
 <p>En 2025 la fotovoltaica produjo en España 50&nbsp;188 GWh, el 18,4 % de la electricidad (el 21,3 % contando el autoconsumo, que ya supera los 9 GW instalados).</p>
@@ -379,13 +395,21 @@
 <ul>
 <li>\(\rho\): densidad del aire (\(\text{1,25}\ \text{kg/m}^{3}\) a nivel del mar; baja con la altitud y la temperatura)</li>
 <li>\(v\): velocidad del viento (m/s)</li>
-<li>\(S\): área barrida por las palas (m<sup>2</sup>)</li>
+<li>\(S\): área barrida por las palas (m<sup>2</sup>): el círculo que dibujan al girar, cuyo radio es la longitud de una pala, la mitad del diámetro del rotor. Se calcula con \(S = \pi\cdot r^{2}\)</li>
 </ul>
 <p>En realidad, <strong>la potencia anterior no es posible aprovecharla completamente.</strong> Existe un límite (llamado límite de Betz) que indica que un aerogenerador no puede aprovechar más del 59,3 % de esa potencia (se debe a la conservación de la masa y de la cantidad de movimiento del aire: para sacarle toda su energía habría que pararlo del todo detrás de las palas, y entonces no dejaría pasar al que llega). <strong>Teniendo en cuenta este límite y tomando un valor más o menos aproximado de la densidad del aire, </strong>podemos estimar la potencia teórica que puede dar un aerogenerador como:</p>
 <div class="marco-formula"><p class="formula-bloque">\[P_t = \text{0,37}\cdot v^{3}\cdot S\]</p></div>
 <p>El 0,37 sale de multiplicar la mitad de la densidad del aire por el límite de Betz: \(\frac{1}{2}\cdot \text{1,25}\cdot \text{0,593} \approx \text{0,37}\). Si un ejercicio te da otra densidad del aire, rehaz la cuenta a partir de \(P_{\text{máx}}\).</p>
 <p>Es un máximo teórico: los aerogeneradores reales aprovechan como mucho entre el 45 y el 50 % de la energía del viento (entre el 75 y el 85 % de \(P_t\)), y solo cerca de la velocidad de viento para la que están diseñados. Por eso, cuando un ejercicio aplica un rendimiento \(\eta\) a \(P_t\), ese \(\eta\) no puede pasar de unos 0,85.</p>
-<p>Estas fórmulas valen hasta la <strong>velocidad nominal</strong> del aerogenerador (unos 10-12 m/s). Con más viento, el aerogenerador gira sus palas para no pasarse y da siempre su <strong>potencia nominal</strong>; por encima de unos 25 m/s se para.</p></div></div></section><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><h3 id="sim3d-aerogenerador">Simulación: aerogenerador</h3>
+<p>Estas fórmulas valen hasta la <strong>velocidad nominal</strong> del aerogenerador (unos 10-12 m/s). Con más viento, el aerogenerador gira sus palas para no pasarse y da siempre su <strong>potencia nominal</strong>; por encima de unos 25 m/s se para.</p>
+<div class="bloque bloque-resuelto"><p class="bloque-titulo">Ejemplo resuelto</p>
+<p>Un aerogenerador pequeño tiene un rotor de 50 m de diámetro. ¿Qué potencia teórica puede dar con un viento de 8 m/s?</p>
+<ol>
+<li>Área barrida: el radio es 25 m, así que \(S = \pi\cdot 25^{2}\) = 1963 m<sup>2</sup>.</li>
+<li>Potencia teórica: \(P_t = \text{0,37}\cdot 8^{3}\cdot 1963\) = 371 870 W, unos 372 kW.</li>
+</ol>
+<p>Si el ejercicio da la velocidad en km/h, pásala antes a m/s dividiendo entre 3,6: va al cubo, y un error en ella se multiplica.</p>
+</div></div></div></section><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><h3 id="sim3d-aerogenerador">Simulación: aerogenerador</h3>
 <p>Aquí tienes un aerogenerador de eje horizontal, con la góndola abierta para ver lo que hay dentro, y uno de eje vertical. Cambia la velocidad del viento y mira cómo se frena el aire al pasar por el rotor, cuánta potencia da el aerogenerador y cuánta el parque entero. Pulsa «Iniciar simulación 3D»; arrastra para girar el modelo y acércate con la rueda del ratón o pellizcando la pantalla. Con los botones de vista vas directamente a cada parte.</p>
 <iframe class="sda08-sim3d" name="tipo=horizontal" src="../content/resources/sim_aerogenerador.html" title="Simulación 3D interactiva de un aerogenerador y de un parque eólico" width="100%" height="720" loading="lazy" allowfullscreen="allowfullscreen" style="display: block; width: 100%; max-width: 1100px; margin: 1rem auto .4rem; border: 1px solid #d5dde3; border-radius: 12px; background: #ffffff;"></iframe>
 <p style="text-align: center; font-size: .92em;"><a class="sda08-completa" href="../content/resources/sim_aerogenerador.html" target="_blank" rel="noopener">Abrir a pantalla completa</a></p>
