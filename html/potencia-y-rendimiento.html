@@ -54,7 +54,7 @@
 </button></header>
 <div class="box-content">
 <div id="idevice-mv4aashn-4akkizssb" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mv4aashn-4akkizssb&quot;}">
-<style>.exe-content{--chrome:#417e72;--chrome-osc:#2b6156;--chrome-tinte:#f0f7f6;--chrome-linea:#c8ded9}</style><p>En la mayoría de los procesos de intercambio energético y/o realización de trabajo un factor importante es <strong>el tiempo empleado en el proceso.</strong></p>
+<style>.exe-content{--chrome:#417e72;--chrome-osc:#2b6156;--chrome-tinte:#f0f7f6;--chrome-linea:#c8ded9}</style><p>Dos hervidores calientan la misma agua, pero uno tarda la mitad. Los dos gastan la misma energía; el rápido tiene el doble de potencia. La <strong>potencia</strong> dice cuánta energía se gasta en cada segundo.</p>
 <p>Si nos fijamos en aquellos aparatos que, como una nevera, un secador, una bombilla, etc., consumen energía eléctrica y la transforman para enfriar, calentar, iluminar..., <strong>la magnitud física que relaciona la energía eléctrica consumida en una unidad de tiempo se llama potencia.</strong></p>
 <div class="marco-formula"><p class="formula-bloque">\[P = \frac{W}{t} = \frac{E}{t}\]</p></div>
 <p>donde:</p>
@@ -96,7 +96,7 @@
 <p>El <strong>rendimiento</strong> puede definirse como la <strong>relación entre el trabajo que sale (trabajo útil) y el que entra (trabajo suministrado) en un sistema,</strong> o como la relación entre <strong>la potencia que sale y la que entra, </strong>o como la relación entre <strong>la energía que sale y entra.</strong></p>
 <p>En general, el rendimiento compara lo que se obtiene con lo que cuesta:</p>
 <div class="marco-formula"><p class="formula-bloque">\[\begin{aligned} \eta &= \frac{E_{\text{útil}}}{E_{\text{absorbida}}} \\ &= \frac{W_{\text{útil}}}{W_{\text{absorbido}}} \\ &= \frac{P_{\text{útil}}}{P_{\text{absorbida}}} \end{aligned}\]</p></div>
-<p>El rendimiento así obtenido es un valor que <strong>siempre será menor que 1</strong>, porque no puedo crear energía de la nada. No puedo obtener mayor energía (E<sub>útil</sub>) que la que entra en el sistema (E<sub>absorbida</sub>).</p>
+<p>El rendimiento así obtenido es un valor que <strong>siempre será menor que 1</strong>, porque una máquina no crea energía: nunca sale más (E<sub>útil</sub>) de la que entra (E<sub>absorbida</sub>).</p>
 <p>Habitualmente el rendimiento <strong>se expresa en porcentaje</strong>, para lo que hay que <strong>multiplicar por 100</strong> el valor obtenido con la fórmula anterior.</p>
 <p>Por ejemplo, un motor que absorbe 1000 W de la red y da 850 W en su eje tiene un rendimiento \(\eta = 850 / 1000\) = 0,85, es decir, del 85 %. Los 150 W restantes se pierden, sobre todo como calor.</p>
 </div>
@@ -120,12 +120,12 @@
 <div class="bloque bloque-resuelto"><p class="bloque-titulo">Ejemplo resuelto</p>
 <p>En una central térmica, la caldera tiene un rendimiento del 90 %, la turbina del 45 %, el alternador del 98 % y el transformador del 99 %. Si el combustible aporta 400 MW, ¿qué potencia eléctrica entrega la central y cuánta se pierde?</p>
 <ol>
-<li>Rendimiento total: \(\eta_{\text{total}} = \text{0,90}\cdot \text{0,45}\cdot \text{0,98}\cdot \text{0,99} = \text{0,393}\), es decir, un 39,3 %.</li>
-<li>Potencia eléctrica: \(P_{\text{útil}} = \eta_{\text{total}}\cdot P_{\text{absorbida}} = \text{0,393}\cdot 400 = \text{157,2}\ \text{MW}\).</li>
-<li>Potencia perdida: \(400 - \text{157,2} = \text{242,8}\ \text{MW}\), la mayor parte en forma de calor que se lleva el agua de refrigeración.</li>
+<li>Rendimiento total: \(\eta_{\text{total}} = \text{0,90}\cdot \text{0,45}\cdot \text{0,98}\cdot \text{0,99} = \text{0,392931}\), es decir, un 39,29 %.</li>
+<li>Potencia eléctrica: \(P_{\text{útil}} = \eta_{\text{total}}\cdot P_{\text{absorbida}} = \text{0,392931}\cdot 400 = \text{157,17}\ \text{MW}\).</li>
+<li>Potencia perdida: \(400 - \text{157,17} = \text{242,83}\ \text{MW}\), la mayor parte en forma de calor que se lleva el agua de refrigeración.</li>
 </ol>
 <p>La figura es un <strong>diagrama de Sankey</strong> de este ejemplo: la potencia se dibuja como una banda cuyo grosor es proporcional a los megavatios, y en cada etapa se separa de ella una rama con lo que se pierde. Así se ve de un vistazo dónde se pierde más.</p>
-<img alt="Diagrama de Sankey de la central térmica del ejemplo: entran 400 MW de combustible; la caldera (η = 90 %) pierde 40 MW, la turbina (η = 45 %) pierde 198 MW, el alternador (η = 98 %) 3,2 MW y el transformador (η = 99 %) 1,6 MW, y a la red llegan 157,2 MW." src="../content/resources/sankey_central_termica.png" width="700" height="301" style="display: block; margin-left: auto; margin-right: auto;" /><a class="ampliar-fig" href="../content/resources/sankey_central_termica.png" target="_blank" rel="noopener" style="display:block;width:max-content;margin:.25rem auto .75rem;font-size:.85em">Ampliar</a>
+<img alt="Diagrama de Sankey de la central térmica del ejemplo: entran 400 MW de combustible; la caldera (η = 90 %) pierde 40 MW, la turbina (η = 45 %) pierde 198 MW, el alternador (η = 98 %) 3,24 MW y el transformador (η = 99 %) 1,588 MW, y a la red llegan 157,17 MW." src="../content/resources/sankey_central_termica.png" width="700" height="301" style="display: block; margin-left: auto; margin-right: auto;" /><a class="ampliar-fig" href="../content/resources/sankey_central_termica.png" target="_blank" rel="noopener" style="display:block;width:max-content;margin:.25rem auto .75rem;font-size:.85em">Ampliar</a>
 <p>La etapa que más pierde es la turbina. Por eso las centrales modernas buscan sobre todo mejorar esa parte, como verás en las centrales de ciclo combinado.</p>
 </div>
 <p>Volverás a usar esta idea en las <a href="../html/centrales-renovables.html">centrales hidroeléctricas</a>, donde se multiplican el rendimiento de la turbina, el del generador y el mecánico.</p>
@@ -152,7 +152,7 @@
 <span>Toggle content</span>
 </button></header>
 <div class="box-content">
-<div id="idevice-sda08-f7-col-energia" class="idevice_node file-attachment" data-idevice-path="../idevices/file-attachment/" data-idevice-type="file-attachment" data-idevice-component-type="json" data-idevice-json-data="{&quot;intro&quot;:&quot;&lt;p&gt;Colección de ejercicios para practicar lo que has visto hasta aquí. Debajo de cada enunciado tienes el resultado, para que compruebes tu solución.&lt;/p&gt;&quot;,&quot;showDescriptions&quot;:true,&quot;attachments&quot;:[{&quot;url&quot;:&quot;../content/resources/ejercicios_energia_potencia_rendimiento.pdf&quot;,&quot;filename&quot;:&quot;ejercicios_energia_potencia_rendimiento.pdf&quot;,&quot;mimeType&quot;:&quot;application/pdf&quot;,&quot;size&quot;:82232,&quot;title&quot;:&quot;Ejercicios: energía, potencia y rendimiento&quot;,&quot;description&quot;:&quot;&quot;}]}" data-idevice-template="file-attachment.html">
+<div id="idevice-sda08-f7-col-energia" class="idevice_node file-attachment" data-idevice-path="../idevices/file-attachment/" data-idevice-type="file-attachment" data-idevice-component-type="json" data-idevice-json-data="{&quot;intro&quot;:&quot;&lt;p&gt;Colección de ejercicios para practicar lo que has visto hasta aquí. Debajo de cada enunciado tienes el resultado, para que compruebes tu solución.&lt;/p&gt;&quot;,&quot;showDescriptions&quot;:true,&quot;attachments&quot;:[{&quot;url&quot;:&quot;../content/resources/ejercicios_energia_potencia_rendimiento.pdf&quot;,&quot;filename&quot;:&quot;ejercicios_energia_potencia_rendimiento.pdf&quot;,&quot;mimeType&quot;:&quot;application/pdf&quot;,&quot;size&quot;:75686,&quot;title&quot;:&quot;Ejercicios: energía, potencia y rendimiento&quot;,&quot;description&quot;:&quot;&quot;}]}" data-idevice-template="file-attachment.html">
 <div class="fileAttachment-IDevice"><div class="fileAttachment-intro"><p>Colección de ejercicios para practicar lo que has visto hasta aquí. Debajo de cada enunciado tienes el resultado, para que compruebes tu solución.</p></div><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--file"><a class="fileAttachment-link" href="../content/resources/ejercicios_energia_potencia_rendimiento.pdf" download="ejercicios_energia_potencia_rendimiento.pdf"><span class="fileAttachment-text"><span class="fileAttachment-title">Ejercicios: energía, potencia y rendimiento</span><span class="fileAttachment-meta">ejercicios_energia_potencia_rendimiento.pdf</span></span></a></li></ul></div>
 </div>
 </div>
